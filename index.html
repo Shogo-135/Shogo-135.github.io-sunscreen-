@@ -7,415 +7,805 @@
   <meta name="description" content="SPF・PA・使用感・低刺激などを徹底比較！2026年最新の日焼け止めおすすめランキング5選を紹介します。スキンアクア、ニベアUV、ビオレUV、ビオレアスリズムなど人気商品を比較。">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@600&display=swap" rel="stylesheet">
 
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3194469533822630"
-     crossorigin="anonymous"></script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3194469533822630" crossorigin="anonymous"></script>
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    :root {
-      --accent: #c0648a;
-      --accent-light: #fdf0f5;
-      --text: #1a1a1a;
-      --muted: #777;
-      --border: #e8e0e4;
-      --bg: #fdf8f9;
-      --white: #fff;
+    :root{
+      --accent:#c0648a;
+      --accent-dark:#8d3f62;
+      --accent-light:#fdf0f5;
+      --accent-mid:#f0b7cf;
+      --text:#1a1a1a;
+      --muted:#666;
+      --border:#e6dbe1;
+      --bg:#fdf8f9;
+      --white:#fff;
+      --warn-bg:#fff8e1;
+      --warn-border:#f0b429;
     }
-    body { font-family: 'Noto Sans JP', sans-serif; background: var(--bg); color: var(--text); line-height: 1.8; font-size: 16px; }
+    body{
+      font-family:'Noto Sans JP',sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.85;
+      font-size:16px;
+    }
 
-    header { background: var(--white); border-bottom: 1px solid var(--border); padding: 0 1rem; }
-    .header-inner { max-width: 820px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 56px; }
-    .site-name { font-size: 1.1rem; font-weight: 700; color: var(--accent); text-decoration: none; }
-    nav a { font-size: 0.85rem; color: var(--muted); text-decoration: none; margin-left: 1.2rem; }
+    /* HEADER */
+    header{
+      background:var(--white);
+      border-bottom:2px solid var(--accent);
+      padding:0 1rem;
+      position:sticky;
+      top:0;
+      z-index:100;
+      box-shadow:0 2px 8px rgba(0,0,0,.06);
+    }
+    .header-inner{
+      max-width:900px;margin:0 auto;
+      display:flex;align-items:center;justify-content:space-between;
+      height:56px;
+    }
+    .site-name{
+      font-size:1.1rem;font-weight:700;color:var(--accent);
+      text-decoration:none;
+    }
+    nav a{
+      font-size:0.85rem;color:var(--muted);
+      text-decoration:none;margin-left:1.2rem;
+    }
+    nav a:hover{ color:var(--accent); }
 
-    .page-wrap { max-width: 820px; margin: 2rem auto; padding: 0 1rem; display: grid; grid-template-columns: 1fr 260px; gap: 2rem; align-items: start; }
-    @media (max-width: 680px) { .page-wrap { grid-template-columns: 1fr; } .sidebar { display: none; } }
+    /* LAYOUT */
+    .page-wrap{
+      max-width:900px;margin:2rem auto;padding:0 1rem;
+      display:grid;grid-template-columns:1fr 260px;gap:2rem;align-items:start;
+    }
+    @media (max-width:700px){
+      .page-wrap{ grid-template-columns:1fr; }
+      .sidebar{ display:none; }
+    }
 
-    article { background: var(--white); border-radius: 12px; padding: 2rem; }
-    .article-meta { font-size: 0.8rem; color: var(--muted); margin-bottom: 0.75rem; }
-    .article-meta span { margin-right: 1rem; }
-    article h1 { font-size: 1.45rem; font-weight: 700; line-height: 1.45; margin-bottom: 1rem; }
+    /* ARTICLE */
+    article{
+      background:var(--white);
+      border-radius:14px;
+      padding:2rem 2.25rem;
+      box-shadow:0 2px 12px rgba(0,0,0,.05);
+    }
+    @media (max-width:480px){ article{ padding:1.25rem; } }
 
-    .toc { background: var(--accent-light); border-left: 4px solid var(--accent); border-radius: 0 8px 8px 0; padding: 1rem 1.25rem; margin: 1.5rem 0; }
-    .toc-title { font-weight: 700; font-size: 0.9rem; margin-bottom: 0.5rem; color: var(--accent); }
-    .toc ol { padding-left: 1.2rem; }
-    .toc li { font-size: 0.85rem; margin: 0.25rem 0; }
-    .toc a { color: var(--accent); text-decoration: none; }
+    .article-meta{
+      font-size:0.8rem;color:var(--muted);
+      margin-bottom:0.75rem;display:flex;gap:1rem;flex-wrap:wrap;
+    }
+    .article-meta span{ display:flex;align-items:center;gap:.3rem; }
+    article h1{
+      font-family:'Shippori Mincho',serif;
+      font-size:1.55rem;font-weight:600;line-height:1.5;
+      margin-bottom:1rem;color:#111;
+    }
 
-    article h2 { font-size: 1.15rem; font-weight: 700; border-left: 4px solid var(--accent); padding-left: 0.75rem; margin: 2rem 0 0.75rem; }
-    article h3 { font-size: 1rem; font-weight: 700; margin: 1.25rem 0 0.4rem; color: var(--accent); }
-    article p { margin-bottom: 1rem; font-size: 0.95rem; }
+    .hero-img{
+      width:100%;height:220px;
+      background:linear-gradient(135deg,var(--accent) 0%, #e57cb0 50%, var(--accent-mid) 100%);
+      border-radius:10px;display:flex;align-items:center;justify-content:center;
+      margin-bottom:1.25rem;font-size:4rem;
+    }
 
-    /* ランキングカード */
-    .rank-card { border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem; margin: 1.25rem 0; }
-    .rank-header { display: flex; gap: 0.75rem; align-items: flex-start; margin-bottom: 0.75rem; }
-    .rank-num { min-width: 38px; height: 38px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 1rem; color: #fff; flex-shrink: 0; margin-top: 2px; }
-    .gold   { background: #c8930a; }
-    .silver { background: #7a7a7a; }
-    .bronze { background: #9e5c2a; }
-    .rank4  { background: #c0648a; }
-    .rank5  { background: #c0648a; }
-    .rank-name { font-weight: 700; font-size: 0.98rem; line-height: 1.5; }
-    .rank-price { font-size: 0.82rem; color: var(--muted); margin-top: 0.2rem; }
-    .rank-specs { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.5rem 0 0.75rem; }
-    .spec-tag { background: var(--accent-light); color: var(--accent); font-size: 0.75rem; padding: 0.2rem 0.6rem; border-radius: 999px; font-weight: 500; }
-    .rank-desc { font-size: 0.88rem; color: #333; margin-bottom: 0.75rem; line-height: 1.75; }
-    .btn-row { display: flex; gap: 0.6rem; flex-wrap: wrap; }
-    .aff-btn { flex: 1; min-width: 120px; display: block; text-align: center; padding: 0.65rem 1rem; border-radius: 7px; text-decoration: none; font-weight: 700; font-size: 0.85rem; transition: opacity 0.2s; }
-    .aff-btn:hover { opacity: 0.82; }
-    .btn-amazon  { background: #ff9900; color: #111; }
-    .btn-rakuten { background: #bf0000; color: #fff; }
+    /* TOC */
+    .toc{
+      background:var(--accent-light);
+      border-left:4px solid var(--accent);
+      border-radius:0 10px 10px 0;
+      padding:1.1rem 1.4rem;
+      margin:1.5rem 0;
+    }
+    .toc-title{ font-weight:700;font-size:.9rem;margin-bottom:.6rem;color:var(--accent); }
+    .toc ol{ padding-left:1.3rem; }
+    .toc li{ font-size:.85rem;margin:.3rem 0; }
+    .toc a{ color:var(--accent); text-decoration:none; }
+    .toc a:hover{ text-decoration:underline; }
 
-    /* 比較表 */
-    .comparison-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; margin: 1rem 0; display: block; overflow-x: auto; }
-    .comparison-table th { background: var(--accent); color: #fff; padding: 0.55rem 0.7rem; text-align: left; white-space: nowrap; }
-    .comparison-table td { padding: 0.55rem 0.7rem; border-bottom: 1px solid var(--border); white-space: nowrap; }
-    .comparison-table tr:nth-child(even) td { background: var(--accent-light); }
+    /* HEADINGS */
+    article h2{
+      font-size:1.2rem;font-weight:700;
+      background:linear-gradient(90deg,var(--accent-light) 0%, transparent 100%);
+      border-left:5px solid var(--accent);
+      padding:.55rem .9rem;
+      margin:2.25rem 0 .9rem;
+      border-radius:0 6px 6px 0;
+    }
+    article h3{
+      font-size:1.0rem;font-weight:700;
+      margin:1.5rem 0 .5rem;
+      color:var(--accent-dark);
+      padding-left:.7rem;
+      border-left:3px solid var(--accent-mid);
+    }
+    article p{ margin-bottom:1.1rem;font-size:.95rem; }
+    article ul, article ol{ padding-left:1.4rem;margin-bottom:1rem; }
+    article li{ font-size:.93rem;margin:.35rem 0; }
 
-    /* ポイントボックス */
-    .point-box { background: var(--accent-light); border: 1px solid #e0b0c4; border-radius: 8px; padding: 1rem 1.2rem; margin: 1rem 0; }
-    .point-box ul { padding-left: 1.2rem; }
-    .point-box li { font-size: 0.9rem; margin: 0.3rem 0; }
+    /* Boxes */
+    .point-box{
+      background:var(--accent-light);
+      border:1px solid var(--accent-mid);
+      border-radius:10px;
+      padding:1rem 1.3rem;
+      margin:1.1rem 0;
+    }
+    .point-box .box-title{ font-weight:700;font-size:.88rem;color:var(--accent-dark);margin-bottom:.5rem; }
+    .point-box ul{ padding-left:1.2rem; }
+    .point-box li{ font-size:.9rem;margin:.3rem 0; }
 
-    /* AdSense広告枠 */
-    .ad-unit { background: #f5f0f2; border: 1px dashed #cbb8c0; border-radius: 8px; padding: 1rem; text-align: center; color: #aaa; font-size: 0.75rem; margin: 1.5rem 0; min-height: 90px; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 4px; }
+    .warn-box{
+      background:var(--warn-bg);
+      border-left:4px solid var(--warn-border);
+      border-radius:0 10px 10px 0;
+      padding:1rem 1.3rem;
+      margin:1.1rem 0;
+      font-size:.91rem;
+    }
+    .warn-box .box-title{ font-weight:700;color:#b07c00;margin-bottom:.4rem; }
 
-    /* サイドバー */
-    .sidebar { display: flex; flex-direction: column; gap: 1.25rem; }
-    .sidebar-card { background: var(--white); border-radius: 10px; padding: 1.25rem; }
-    .sidebar-card h4 { font-size: 0.9rem; font-weight: 700; margin-bottom: 0.75rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--accent); }
-    .sidebar-card ul { list-style: none; }
-    .sidebar-card li { font-size: 0.85rem; padding: 0.35rem 0; border-bottom: 1px solid var(--border); }
-    .sidebar-card li:last-child { border-bottom: none; }
-    .sidebar-card a { color: var(--text); text-decoration: none; }
-    .sidebar-ad { background: #f5f0f2; border: 1px dashed #cbb8c0; border-radius: 8px; padding: 1rem; text-align: center; font-size: 0.75rem; color: #aaa; min-height: 250px; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 4px; }
+    .info-box{
+      background:#f2eeff;
+      border-left:4px solid #6f4bd9;
+      border-radius:0 10px 10px 0;
+      padding:1rem 1.3rem;
+      margin:1.1rem 0;
+      font-size:.91rem;
+    }
+    .info-box .box-title{ font-weight:700;color:#4a2bb7;margin-bottom:.4rem; }
 
-    footer { text-align: center; padding: 2rem 1rem; font-size: 0.8rem; color: var(--muted); margin-top: 1rem; }
-    footer a { color: var(--muted); }
+    /* RANK */
+    .rank-card{
+      border:1px solid var(--border);
+      border-radius:12px;
+      padding:1.4rem;
+      margin:1.5rem 0;
+      transition:box-shadow .2s;
+    }
+    .rank-card:hover{ box-shadow:0 4px 16px rgba(0,0,0,.09); }
+    .rank-card.top1{ border-color:#c0648a;border-width:2px; }
+
+    .rank-header{ display:flex;gap:.85rem;align-items:center;margin-bottom:.9rem; }
+    .rank-num{
+      min-width:42px;height:42px;border-radius:50%;
+      display:flex;align-items:center;justify-content:center;
+      font-weight:700;font-size:1.05rem;color:#fff;flex-shrink:0;
+    }
+    .gold{ background:linear-gradient(135deg,#e6a817,#c8930a); }
+    .silver{ background:linear-gradient(135deg,#999,#666); }
+    .bronze{ background:linear-gradient(135deg,#bf7a3a,#9e5c2a); }
+    .rank4,.rank5{ background:linear-gradient(135deg,#d36aa2,#b14c7a); }
+
+    .rank-name{ font-weight:700;font-size:1.1rem;line-height:1.35; }
+    .rank-price{ font-size:.82rem;color:var(--muted);margin-top:.1rem; }
+
+    .rank-badge{
+      display:inline-block;background:var(--accent);
+      color:#fff;font-size:.72rem;font-weight:700;
+      padding:.15rem .55rem;border-radius:4px;margin-left:.5rem;
+      vertical-align:middle;
+    }
+
+    .rank-specs{ display:flex;flex-wrap:wrap;gap:.4rem;margin:.5rem 0 .9rem; }
+    .spec-tag{
+      background:var(--accent-light);
+      color:var(--accent-dark);
+      font-size:.75rem;padding:.22rem .65rem;border-radius:999px;
+      font-weight:500;border:1px solid var(--accent-mid);
+    }
+
+    /* SCORE BAR */
+    .score-bars{ margin:.75rem 0 1rem; display:flex;flex-direction:column;gap:.45rem; }
+    .score-row{ display:flex;align-items:center;gap:.6rem; }
+    .score-label{ font-size:.78rem;color:var(--muted);width:110px;flex-shrink:0; }
+    .score-bar-bg{ flex:1;height:8px;background:#e8e8e8;border-radius:999px;overflow:hidden; }
+    .score-bar-fill{ height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent),#eaa0c2); }
+    .score-val{ font-size:.78rem;font-weight:700;color:var(--accent);width:34px;text-align:right; }
+
+    /* Pros/Cons */
+    .pros-cons{ display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin:.9rem 0 1rem; }
+    @media (max-width:480px){ .pros-cons{ grid-template-columns:1fr; } }
+    .pros,.cons{ border-radius:8px;padding:.8rem 1rem; }
+    .pros{ background:#f8eff4;border:1px solid #e6c6d8; }
+    .cons{ background:#fff5f5;border:1px solid #fbb; }
+    .pros-title{ font-size:.8rem;font-weight:700;color:var(--accent-dark);margin-bottom:.4rem; }
+    .cons-title{ font-size:.8rem;font-weight:700;color:#c0392b;margin-bottom:.4rem; }
+    .pros ul,.cons ul{ padding-left:1.1rem; }
+    .pros li,.cons li{ font-size:.83rem;margin:.25rem 0; }
+
+    .rank-desc{ font-size:.9rem;color:#333;margin-bottom:.9rem;line-height:1.8; }
+    .rank-desc strong{ color:var(--accent-dark); }
+
+    /* For who */
+    .for-who{
+      background:#f4f8ff;border:1px solid #c5d8f0;
+      border-radius:8px;padding:.75rem 1rem;margin:.75rem 0;
+      font-size:.87rem;
+    }
+    .for-who strong{ color:#1e5fa8; }
+
+    /* Buttons */
+    .btn-row{ display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem; }
+    .aff-btn{
+      flex:1;min-width:120px;display:block;text-align:center;
+      padding:.7rem 1rem;border-radius:8px;
+      text-decoration:none;font-weight:700;font-size:.85rem;
+      transition:all .2s;
+    }
+    .aff-btn:hover{ transform:translateY(-1px);box-shadow:0 3px 10px rgba(0,0,0,.15); }
+    .btn-amazon{ background:#ff9900;color:#111; }
+    .btn-rakuten{ background:#bf0000;color:#fff; }
+
+    /* TABLE */
+    .table-wrap{ overflow-x:auto;margin:1rem 0;border-radius:10px;border:1px solid var(--border); }
+    .comparison-table{ width:100%;border-collapse:collapse;font-size:.82rem;min-width:560px; }
+    .comparison-table th{ background:var(--accent);color:#fff;padding:.65rem .8rem;text-align:left;white-space:nowrap; }
+    .comparison-table td{ padding:.65rem .8rem;border-bottom:1px solid var(--border);white-space:nowrap; }
+    .comparison-table tr:last-child td{ border-bottom:none; }
+    .comparison-table tr:nth-child(even) td{ background:var(--accent-light); }
+    .td-best{ color:var(--accent-dark);font-weight:700; }
+
+    /* FAQ */
+    .faq-item{ border:1px solid var(--border);border-radius:10px;margin:.85rem 0;overflow:hidden; }
+    .faq-q{
+      background:var(--accent-light);
+      padding:.9rem 1.1rem;
+      font-weight:700;
+      font-size:.93rem;
+      cursor:pointer;
+      display:flex;justify-content:space-between;align-items:center;
+    }
+    .faq-q::after{ content:'＋';font-size:1.1rem;color:var(--accent);transition:transform .2s; }
+    .faq-item.open .faq-q::after{ content:'－'; }
+    .faq-a{ padding:.9rem 1.1rem;font-size:.9rem;display:none;border-top:1px solid var(--border);line-height:1.8; }
+    .faq-item.open .faq-a{ display:block; }
+
+    /* Sidebar */
+    .sidebar{ display:flex;flex-direction:column;gap:1.25rem; }
+    .sidebar-card{
+      background:var(--white);border-radius:12px;padding:1.25rem;
+      box-shadow:0 2px 8px rgba(0,0,0,.05);
+    }
+    .sidebar-card h4{
+      font-size:.88rem;font-weight:700;margin-bottom:.75rem;padding-bottom:.5rem;
+      border-bottom:2px solid var(--accent);color:var(--accent-dark);
+    }
+    .sidebar-card ul{ list-style:none; }
+    .sidebar-card li{ font-size:.84rem;padding:.38rem 0;border-bottom:1px solid var(--border); }
+    .sidebar-card li:last-child{ border-bottom:none; }
+    .sidebar-card a{ color:var(--text);text-decoration:none; }
+    .sidebar-card a:hover{ color:var(--accent); }
+
+    footer{ text-align:center;padding:2rem 1rem;font-size:.8rem;color:var(--muted);margin-top:1rem; }
+    footer a{ color:var(--muted); }
+
+    .ad-unit{ margin:1.75rem 0; }
   </style>
 </head>
 
 <body>
-<header>
-  <div class="header-inner">
-    <a class="site-name" href="index.html">✨ 美肌ラボ</a>
-    <nav>
-      <a href="#">美容液</a>
-      <a href="#">化粧水</a>
-      <a href="#">日焼け止め</a>
-    </nav>
+  <header>
+    <div class="header-inner">
+      <a class="site-name" href="index.html">✨ 美肌ラボ</a>
+      <nav>
+        <a href="#">美容液</a>
+        <a href="#">化粧水</a>
+        <a href="#">日焼け止め</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-wrap">
+    <main>
+      <article>
+        <div class="article-meta">
+          <span>📅 2026年4月29日</span>
+          <span>✏️ 編集部</span>
+        </div>
+
+        <h1>【2026年最新】日焼け止めおすすめランキング5選｜乾燥肌・敏感肌も徹底比較</h1>
+
+        <div class="hero-img">☀️</div>
+
+        <!-- 記事上広告 -->
+        <div class="ad-unit">
+          <ins class="adsbygoogle"
+               style="display:block"
+               data-ad-client="ca-pub-3194469533822630"
+               data-ad-slot="7631769546"
+               data-ad-format="auto"
+               data-full-width-responsive="true"></ins>
+          <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <p>日焼け止めは「SPF/PAの強さ」だけで選ぶと失敗しがち。肌なじみ・乾燥しにくさ・落としやすさ・敏感肌適性など、使用感まで含めて選ぶのがコツです。</p>
+        <p>今回はAmazonで人気のアイテムを中心に、毎日使いやすい処方のバランスが良いものをランキング化しました。</p>
+
+        <div class="toc">
+          <div class="toc-title">📋 目次</div>
+          <ol>
+            <li><a href="#how-to-choose">日焼け止めの選び方｜3つのポイント</a></li>
+            <li><a href="#ranking">おすすめ日焼け止め ランキング TOP5</a></li>
+            <li><a href="#comparison">5製品まとめ比較表</a></li>
+            <li><a href="#faq">よくある質問</a></li>
+            <li><a href="#summary">まとめ</a></li>
+          </ol>
+        </div>
+
+        <h2 id="how-to-choose">日焼け止めの選び方｜3つのポイント</h2>
+
+        <h3>① SPF・PAだけで「シーン」も確認</h3>
+        <p>普段使いなら<strong>SPF30〜50 / PA+++〜++++</strong>が目安。外出時間やレジャーの予定に合わせて選ぶと、肌負担を抑えつつしっかり守れます。</p>
+
+        <h3>② 乾燥肌は“ジェル/保湿タイプ”を優先</h3>
+        <p>乾燥しやすい人は、みずみずしいテクスチャーや保湿成分があるタイプがおすすめ。白浮きしにくい処方も相性が良いです。</p>
+
+        <h3>③ 敏感肌は「低刺激条件」をチェック</h3>
+        <p>肌に合うかは個人差があります。香料・アルコールなどが気になる方は、<strong>無香料/エタノールフリー</strong>等の条件を目安に探しましょう。</p>
+
+        <div class="point-box">
+          <div class="box-title">✅ 選び方チェックリスト</div>
+          <ul>
+            <li>乾燥肌 → <strong>ジェル/保湿系</strong>を優先</li>
+            <li>シミ・そばかす対策 → <strong>SPF50+/PA++++</strong>を目安</li>
+            <li>敏感肌 → <strong>無香料・エタノールフリー</strong>等を確認</li>
+          </ul>
+        </div>
+
+        <div class="warn-box">
+          <div class="box-title">⚠️ 注意</div>
+          日焼け止めは塗れば終わりではなく、<strong>汗・摩擦・時間経過で効果が落ちます</strong>。こまめな塗り直しも忘れずに。
+        </div>
+
+        <h2 id="ranking">おすすめ日焼け止め ランキング TOP5</h2>
+
+        <!-- 1位 -->
+        <div class="rank-card top1">
+          <div class="rank-header">
+            <div class="rank-num gold">1</div>
+            <div>
+              <div class="rank-name">スキンアクア スーパー モイスチャーUVジェル 110g</div>
+              <div class="rank-price">ヒアルロン酸配合 / SPF50+・PA++++（密着ジェル）</div>
+            </div>
+          </div>
+
+          <div class="rank-specs">
+            <span class="spec-tag">SPF50+</span>
+            <span class="spec-tag">PA++++</span>
+            <span class="spec-tag">ヒアルロン酸</span>
+            <span class="spec-tag">ジェルタイプ</span>
+            <span class="spec-tag">日常使い</span>
+          </div>
+
+          <div class="score-bars">
+            <div class="score-row"><span class="score-label">保湿感</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:98%"></div></div><span class="score-val">9.8</span></div>
+            <div class="score-row"><span class="score-label">密着感</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:90%"></div></div><span class="score-val">9.0</span></div>
+            <div class="score-row"><span class="score-label">使いやすさ</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:88%"></div></div><span class="score-val">8.8</span></div>
+            <div class="score-row"><span class="score-label">コスパ</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:82%"></div></div><span class="score-val">8.2</span></div>
+          </div>
+
+          <p class="rank-desc">
+            保湿力を重視したジェルタイプの日焼け止め。<strong>ヒアルロン酸配合</strong>で、肌にうるおい感を残しながら紫外線対策ができます。やわらかい使用感で、メイク前にもなじませやすいのが魅力です。
+          </p>
+
+          <div class="pros-cons">
+            <div class="pros">
+              <div class="pros-title">👍 良い点</div>
+              <ul>
+                <li>乾燥しにくい“うるおい系”</li>
+                <li>密着してムラになりにくい</li>
+                <li>ジェルで塗り広げやすい</li>
+                <li>毎日使う前提で選びやすい</li>
+              </ul>
+            </div>
+            <div class="cons">
+              <div class="cons-title">👎 気になる点</div>
+              <ul>
+                <li>よりさっぱり感が欲しい人は好みが分かれる</li>
+                <li>量が少ないと効果が下がる</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="for-who">💁 <strong>こんな人におすすめ：</strong>乾燥しやすい人／日常〜軽い外出中心の方</div>
+
+          <div class="btn-row">
+            <a href="https://amzn.to/4cXFNFI" class="aff-btn btn-amazon" target="_blank" rel="noopener nofollow">Amazonで見る</a>
+            <a href="https://item.rakuten.co.jp/jetdrug/4987241190850-01/" class="aff-btn btn-rakuten" target="_blank" rel="noopener nofollow">楽天で見る</a>
+          </div>
+        </div>
+
+        <!-- 2位 -->
+        <div class="rank-card">
+          <div class="rank-header">
+            <div class="rank-num silver">2</div>
+            <div>
+              <div class="rank-name">ニベアUV ディープ プロテクト &amp; ケア ジェル 80g</div>
+              <div class="rank-price">美容ケアUV / SPF50+・PA++++（シミ・そばかす予防ができるタイプ）</div>
+            </div>
+          </div>
+
+          <div class="rank-specs">
+            <span class="spec-tag">SPF50+</span>
+            <span class="spec-tag">PA++++</span>
+            <span class="spec-tag">美容ケアUV</span>
+            <span class="spec-tag">ジェル</span>
+            <span class="spec-tag">シミ予防</span>
+          </div>
+
+          <div class="score-bars">
+            <div class="score-row"><span class="score-label">予防力目安</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:96%"></div></div><span class="score-val">9.6</span></div>
+            <div class="score-row"><span class="score-label">付け心地</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:86%"></div></div><span class="score-val">8.6</span></div>
+            <div class="score-row"><span class="score-label">コスパ</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:84%"></div></div><span class="score-val">8.4</span></div>
+            <div class="score-row"><span class="score-label">毎日性</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:82%"></div></div><span class="score-val">8.2</span></div>
+          </div>
+
+          <p class="rank-desc">
+            予防美容の観点で選びたい方におすすめ。<strong>SPF50+・PA++++</strong>でしっかり守りつつ、肌をいたわる方向性のUV設計が魅力です。
+          </p>
+
+          <div class="pros-cons">
+            <div class="pros">
+              <div class="pros-title">👍 良い点</div>
+              <ul>
+                <li>予防系を重視する人にハマりやすい</li>
+                <li>ベタつきにくい寄りで使いやすい</li>
+                <li>日常〜しっかり外出まで対応</li>
+              </ul>
+            </div>
+            <div class="cons">
+              <div class="cons-title">👎 気になる点</div>
+              <ul>
+                <li>乾燥が強い日は保湿とセット推奨</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="for-who">💁 <strong>こんな人におすすめ：</strong>予防美容も重視したい／ジェル系で探している方</div>
+
+          <div class="btn-row">
+            <a href="https://amzn.to/3QHNpVf" class="aff-btn btn-amazon" target="_blank" rel="noopener nofollow">Amazonで見る</a>
+            <a href="https://item.rakuten.co.jp/e-konekuto/4901301390424/" class="aff-btn btn-rakuten" target="_blank" rel="noopener nofollow">楽天で見る</a>
+          </div>
+        </div>
+
+        <!-- 3位 -->
+        <div class="rank-card">
+          <div class="rank-header">
+            <div class="rank-num bronze">3</div>
+            <div>
+              <div class="rank-name">ビオレUV アクアリッチ ウォータリーエッセンス 100g</div>
+              <div class="rank-price">ウォータリー処方 / SPF50（Amazon限定表記）</div>
+            </div>
+          </div>
+
+          <div class="rank-specs">
+            <span class="spec-tag">SPF50</span>
+            <span class="spec-tag">みずみずしい</span>
+            <span class="spec-tag">ウォータリー</span>
+            <span class="spec-tag">日常</span>
+            <span class="spec-tag">使いやすい</span>
+          </div>
+
+          <div class="score-bars">
+            <div class="score-row"><span class="score-label">軽さ</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:96%"></div></div><span class="score-val">9.6</span></div>
+            <div class="score-row"><span class="score-label">なじみ</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:90%"></div></div><span class="score-val">9.0</span></div>
+            <div class="score-row"><span class="score-label">快適継続</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:88%"></div></div><span class="score-val">8.8</span></div>
+            <div class="score-row"><span class="score-label">コスパ</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:82%"></div></div><span class="score-val">8.2</span></div>
+          </div>
+
+          <p class="rank-desc">
+            みずみずしい使用感のウォータリータイプ。肌にのばしやすく、日常のケアとして軽やかに続けやすいのがポイントです。
+          </p>
+
+          <div class="pros-cons">
+            <div class="pros">
+              <div class="pros-title">👍 良い点</div>
+              <ul>
+                <li>軽いので付け心地が続く</li>
+                <li>伸ばしやすくムラになりにくい</li>
+                <li>日常用に使いやすい</li>
+              </ul>
+            </div>
+            <div class="cons">
+              <div class="cons-title">👎 気になる点</div>
+              <ul>
+                <li>長時間のレジャーは塗り直し前提</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="for-who">💁 <strong>こんな人におすすめ：</strong>軽い付け心地が好き／毎日つける用を探している方</div>
+
+          <div class="btn-row">
+            <a href="https://amzn.to/4eQ4PsM" class="aff-btn btn-amazon" target="_blank" rel="noopener nofollow">Amazonで見る</a>
+            <a href="https://item.rakuten.co.jp/kaleidolife/jjj128/" class="aff-btn btn-rakuten" target="_blank" rel="noopener nofollow">楽天で見る</a>
+          </div>
+        </div>
+
+        <!-- 4位 -->
+        <div class="rank-card">
+          <div class="rank-header">
+            <div class="rank-num rank4">4</div>
+            <div>
+              <div class="rank-name">ビオレ アスリズム プロテクトエッセンス</div>
+              <div class="rank-price">SPF50+・PA++++ / エッセンス処方</div>
+            </div>
+          </div>
+
+          <div class="rank-specs">
+            <span class="spec-tag">SPF50+</span>
+            <span class="spec-tag">PA++++</span>
+            <span class="spec-tag">アスリズム</span>
+            <span class="spec-tag">エッセンス</span>
+            <span class="spec-tag">外出向き</span>
+          </div>
+
+          <div class="score-bars">
+            <div class="score-row"><span class="score-label">アクティブ向き</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:94%"></div></div><span class="score-val">9.4</span></div>
+            <div class="score-row"><span class="score-label">軽さ</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:88%"></div></div><span class="score-val">8.8</span></div>
+            <div class="score-row"><span class="score-label">カバー力</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:90%"></div></div><span class="score-val">9.0</span></div>
+            <div class="score-row"><span class="score-label">継続性</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:84%"></div></div><span class="score-val">8.4</span></div>
+          </div>
+
+          <p class="rank-desc">
+            アクティブシーンにも合わせやすいエッセンス系。<strong>SPF50+・PA++++</strong>でしっかりカバーしつつ、テクスチャーが軽めで使い続けやすいのが魅力です。
+          </p>
+
+          <div class="pros-cons">
+            <div class="pros">
+              <div class="pros-title">👍 良い点</div>
+              <ul>
+                <li>外出・アクティブ用途に合う</li>
+                <li>重くなりにくい</li>
+                <li>高い防御力（目安）</li>
+              </ul>
+            </div>
+            <div class="cons">
+              <div class="cons-title">👎 気になる点</div>
+              <ul>
+                <li>密着度は“塗る量”で変わる</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="for-who">💁 <strong>こんな人におすすめ：</strong>通勤・通学や外出が多い／アクティブ派</div>
+
+          <div class="btn-row">
+            <a href="https://amzn.to/4tRhdh0" class="aff-btn btn-amazon" target="_blank" rel="noopener nofollow">Amazonで見る</a>
+            <a href="https://item.rakuten.co.jp/e-konekuto/4901301431073/" class="aff-btn btn-rakuten" target="_blank" rel="noopener nofollow">楽天で見る</a>
+          </div>
+        </div>
+
+        <!-- 5位 -->
+        <div class="rank-card">
+          <div class="rank-header">
+            <div class="rank-num rank5">5</div>
+            <div>
+              <div class="rank-name">スキンアクア ヒアルロンセラムUV SPF50+・PA++++</div>
+              <div class="rank-price">エタノールフリー / 無香料・無着色・パラベンフリー</div>
+            </div>
+          </div>
+
+          <div class="rank-specs">
+            <span class="spec-tag">SPF50+</span>
+            <span class="spec-tag">PA++++</span>
+            <span class="spec-tag">ヒアルロン酸</span>
+            <span class="spec-tag">エタノールフリー</span>
+            <span class="spec-tag">無香料</span>
+            <span class="spec-tag">敏感肌配慮</span>
+            <span class="spec-tag">美容下地</span>
+          </div>
+
+          <div class="score-bars">
+            <div class="score-row"><span class="score-label">敏感肌配慮</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:95%"></div></div><span class="score-val">9.5</span></div>
+            <div class="score-row"><span class="score-label">保湿感</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:88%"></div></div><span class="score-val">8.8</span></div>
+            <div class="score-row"><span class="score-label">使用感</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:86%"></div></div><span class="score-val">8.6</span></div>
+            <div class="score-row"><span class="score-label">コスパ</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:80%"></div></div><span class="score-val">8.0</span></div>
+          </div>
+
+          <p class="rank-desc">
+            敏感肌でも使いやすい条件（<strong>エタノールフリー・無香料・無着色など</strong>）を重視したUV。3種のヒアルロン酸を配合して、うるおいを感じる仕上がりを狙えます。
+          </p>
+
+          <div class="pros-cons">
+            <div class="pros">
+              <div class="pros-title">👍 良い点</div>
+              <ul>
+                <li>低刺激条件を満たしやすい</li>
+                <li>ヒアルロン酸でうるおい設計</li>
+                <li>美容下地としても使える</li>
+              </ul>
+            </div>
+            <div class="cons">
+              <div class="cons-title">👎 気になる点</div>
+              <ul>
+                <li>肌との相性が最優先（パッチテスト推奨）</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="for-who">💁 <strong>こんな人におすすめ：</strong>敏感肌配慮を最優先したい／朝の時短もしたい方</div>
+
+          <div class="btn-row">
+            <a href="https://amzn.to/42bYyAb" class="aff-btn btn-amazon" target="_blank" rel="noopener nofollow">Amazonで見る</a>
+            <a href="https://item.rakuten.co.jp/jackknife/aj4737e56b86c341/" class="aff-btn btn-rakuten" target="_blank" rel="noopener nofollow">楽天で見る</a>
+          </div>
+        </div>
+
+        <!-- 記事中広告 -->
+        <div class="ad-unit">
+          <ins class="adsbygoogle"
+               style="display:block"
+               data-ad-client="ca-pub-3194469533822630"
+               data-ad-slot="7631769546"
+               data-ad-format="auto"
+               data-full-width-responsive="true"></ins>
+          <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- 比較表 -->
+        <h2 id="comparison">5製品まとめ比較表</h2>
+        <div class="table-wrap">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th>順位</th>
+                <th>商品名</th>
+                <th>SPF/PA</th>
+                <th>タイプ</th>
+                <th>おすすめの人</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td><strong>スキンアクア スーパーモイスチャーUVジェル</strong></td>
+                <td>SPF50+ / PA++++</td>
+                <td>ジェル・保湿</td>
+                <td class="td-best">乾燥しやすい人</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td><strong>ニベアUV ディープ プロテクト &amp; ケア ジェル</strong></td>
+                <td>SPF50+ / PA++++</td>
+                <td>ジェル・ケア</td>
+                <td class="td-best">予防美容も重視</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td><strong>ビオレUV アクアリッチ ウォータリーエッセンス</strong></td>
+                <td>SPF50</td>
+                <td>ウォータリー</td>
+                <td class="td-best">軽い付け心地が好き</td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td><strong>ビオレ アスリズム プロテクトエッセンス</strong></td>
+                <td>SPF50+ / PA++++</td>
+                <td>エッセンス</td>
+                <td class="td-best">外出・アクティブ向き</td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td><strong>スキンアクア ヒアルロンセラムUV</strong></td>
+                <td>SPF50+ / PA++++</td>
+                <td>敏感肌配慮・美容下地</td>
+                <td class="td-best">低刺激条件を重視</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- FAQ -->
+        <h2 id="faq">よくある質問</h2>
+
+        <div class="faq-item">
+          <div class="faq-q">日焼け止めは何時間おきに塗り直すべきですか？</div>
+          <div class="faq-a">
+            <p>目安は<strong>2〜3時間ごと</strong>です。汗をかいたり摩擦があった日は、早めの塗り直しを意識しましょう。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">乾燥肌ですが、日焼け止めがしみるのはなぜ？</div>
+          <div class="faq-a">
+            <p>肌バリアが弱っていると、成分が刺激になってしみることがあります。低刺激条件（無香料/エタノールフリー等）や保湿を厚めにし、少量から試すのがおすすめです。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">ウォータープルーフと書いてあれば塗り直し不要？</div>
+          <div class="faq-a">
+            <p>ウォータープルーフでも時間経過・こすれで落ちることがあります。基本は塗り直しを前提に考えてください。</p>
+          </div>
+        </div>
+
+        <!-- まとめ -->
+        <h2 id="summary">まとめ</h2>
+        <p>今回は日焼け止めおすすめランキング5選を紹介しました。選ぶときは、<strong>SPF/PAに加えて「乾燥しにくさ・使用感・刺激への配慮」</strong>をチェックするのが重要です。</p>
+
+        <div class="point-box">
+          <div class="box-title">🏆 スタイル別おすすめ</div>
+          <ul>
+            <li>💗 乾燥しやすい → <strong>1位 スキンアクアUVジェル</strong></li>
+            <li>予防美容も重視 → <strong>2位 ニベアUVジェル</strong></li>
+            <li>みずみずしく軽い → <strong>3位 ビオレUVアクアリッチ</strong></li>
+            <li>外出・アクティブ → <strong>4位 ビオレ アスリズム</strong></li>
+            <li>敏感肌配慮 → <strong>5位 ヒアルロンセラムUV</strong></li>
+          </ul>
+        </div>
+
+        <p>気になった商品は各リンクから在庫や価格も確認してみてください。</p>
+
+        <!-- 記事下広告 -->
+        <div class="ad-unit">
+          <ins class="adsbygoogle"
+               style="display:block"
+               data-ad-client="ca-pub-3194469533822630"
+               data-ad-slot="7631769546"
+               data-ad-format="auto"
+               data-full-width-responsive="true"></ins>
+          <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+      </article>
+    </main>
+
+    <aside class="sidebar">
+      <!-- サイドバー広告 -->
+      <div class="ad-unit" style="margin:0;">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-3194469533822630"
+             data-ad-slot="8492206482"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <div class="sidebar-card">
+        <h4>人気記事</h4>
+        <ul>
+          <li><a href="#">化粧水おすすめランキング5選</a></li>
+          <li><a href="#">日焼け止め徹底比較2026</a></li>
+          <li><a href="#">洗顔フォームおすすめ5選</a></li>
+          <li><a href="#">韓国コスメ人気ランキング</a></li>
+        </ul>
+      </div>
+
+      <div class="sidebar-card">
+        <h4>カテゴリー</h4>
+        <ul>
+          <li><a href="#">美容液</a></li>
+          <li><a href="#">化粧水・乳液</a></li>
+          <li><a href="#">日焼け止め</a></li>
+          <li><a href="#">韓国コスメ</a></li>
+        </ul>
+      </div>
+    </aside>
   </div>
-</header>
 
-<div class="page-wrap">
-<main>
-<article>
+  <footer>
+    <p>© 2026 美肌ラボ | <a href="#">プライバシーポリシー</a> | <a href="#">お問い合わせ</a></p>
+    <p style="margin-top:0.5rem;font-size:0.75rem;">※本サイトはアフィリエイト広告・Google AdSenseを利用しています。</p>
+  </footer>
 
-  <div class="article-meta">
-    <span>📅 2026年4月29日</span>
-    <span>✏️ 編集部</span>
-  </div>
-
-  <h1>【2026年最新】日焼け止めおすすめランキング5選｜乾燥肌・敏感肌も徹底比較</h1>
-
-  <!-- ★ 広告① 記事上
-       下のAdSenseをそのまま利用（必要なら置換） -->
-  <!-- sunscreen -->
-  <ins class="adsbygoogle"
-      style="display:block"
-      data-ad-client="ca-pub-3194469533822630"
-      data-ad-slot="7631769546"
-      data-ad-format="auto"
-      data-full-width-responsive="true"></ins>
   <script>
-      (adsbygoogle = window.adsbygoogle || []).push({});
+    // FAQ トグル
+    document.querySelectorAll('.faq-q').forEach(q => {
+      q.addEventListener('click', () => {
+        q.closest('.faq-item').classList.toggle('open');
+      });
+    });
   </script>
-
-  <div class="toc">
-    <div class="toc-title">📋 目次</div>
-    <ol>
-      <li><a href="#how-to-choose">日焼け止めの選び方｜3つのポイント</a></li>
-      <li><a href="#ranking">おすすめ日焼け止め ランキング TOP5</a></li>
-      <li><a href="#comparison">5製品まとめ比較表</a></li>
-      <li><a href="#summary">まとめ</a></li>
-    </ol>
-  </div>
-
-  <p>日焼け止めは「SPF/PAの強さ」だけで選ぶと失敗しがち。肌なじみ・乾燥しにくさ・落としやすさ・敏感肌適性など、使用感まで含めて選ぶのがコツです。</p>
-  <p>今回はAmazonで人気のアイテムを中心に、毎日使いやすい処方のバランスが良いものをランキング化しました。</p>
-
-  <h2 id="how-to-choose">日焼け止めの選び方｜3つのポイント</h2>
-
-  <h3>① SPF・PAだけでなく「シーン」も確認</h3>
-  <p>普段使いなら<strong>SPF30〜50/PA+++〜++++</strong>が目安。外出時間やレジャーの予定に合わせて選ぶと、肌負担を抑えつつしっかり守れます。</p>
-
-  <h3>② 乾燥肌は“ジェル/保湿タイプ”を優先</h3>
-  <p>乾燥しやすい人は、みずみずしいテクスチャーや保湿成分があるタイプがおすすめ。白浮きしにくい処方も相性が良いです。</p>
-
-  <h3>③ 敏感肌は「低刺激・無香料・エタノールフリー」などもチェック</h3>
-  <p>肌に合うかは個人差があります。香料・アルコールなどが気になる方は、配合条件（無香料・エタノールフリー等）を参考にしましょう。</p>
-
-  <div class="point-box">
-    <ul>
-      <li>✅ 乾燥肌 → <strong>ジェル/保湿系</strong>を優先</li>
-      <li>✅ シミ・そばかす対策 → <strong>SPF50+/PA++++</strong>を目安に</li>
-      <li>✅ 敏感肌 → <strong>無香料・エタノールフリー</strong>等を確認</li>
-    </ul>
-  </div>
-
-  <h2 id="ranking">おすすめ日焼け止め ランキング TOP5</h2>
-
-  <!-- 1位 -->
-  <div class="rank-card">
-    <div class="rank-header">
-      <div class="rank-num gold">1</div>
-      <div>
-        <div class="rank-name">スキンアクア(SKIN AQUA) スーパーモイスチャーUVジェル 日焼け止め 110g</div>
-        <div class="rank-price">成分：ヒアルロン酸配合 / SPF50+・PA++++（密着ジェル）</div>
-      </div>
-    </div>
-    <div class="rank-specs">
-      <span class="spec-tag">SPF50+</span>
-      <span class="spec-tag">PA++++</span>
-      <span class="spec-tag">ヒアルロン酸</span>
-      <span class="spec-tag">ジェルタイプ</span>
-      <span class="spec-tag">スーッと密着</span>
-      <span class="spec-tag">日常使い</span>
-    </div>
-    <p class="rank-desc">保湿力を重視したジェルタイプの日焼け止め。ヒアルロン酸配合で、肌にうるおい感を残しながら紫外線対策ができます。やわらかい使用感で、メイク前にもなじませやすいのが魅力。毎日つけるものだからこそ、乾燥しにくさを求める方に相性の良い1本です。</p>
-    <div class="btn-row">
-      <a href="https://amzn.to/4cXFNFI" class="aff-btn btn-amazon" target="_blank" rel="noopener nofollow">Amazonで見る</a>
-      <a href="https://item.rakuten.co.jp/jetdrug/4987241190850-01/" class="aff-btn btn-rakuten" target="_blank" rel="noopener nofollow">楽天で見る</a>
-    </div>
-  </div>
-
-  <!-- 2位 -->
-  <div class="rank-card">
-    <div class="rank-header">
-      <div class="rank-num silver">2</div>
-      <div>
-        <div class="rank-name">ニベアUV ディープ プロテクト &amp; ケア ジェル 80g</div>
-        <div class="rank-price">成分：美容ケアUV / SPF50+・PA++++（シミ・そばかす予防ができるタイプ）</div>
-      </div>
-    </div>
-    <div class="rank-specs">
-      <span class="spec-tag">SPF50+</span>
-      <span class="spec-tag">PA++++</span>
-      <span class="spec-tag">美容ケアUV</span>
-      <span class="spec-tag">ジェル</span>
-      <span class="spec-tag">シミ予防</span>
-      <span class="spec-tag">ニベア</span>
-    </div>
-    <p class="rank-desc">予防美容の観点で選びたい方におすすめのジェルタイプ。SPF50+・PA++++でしっかり紫外線をブロックしつつ、肌をいたわる方向性のUV設計が魅力です。ベタつきにくい使い心地で、日常の外出からしっかりケアしたい日まで幅広く活躍します。</p>
-    <div class="btn-row">
-      <a href="https://amzn.to/3QHNpVf" class="aff-btn btn-amazon" target="_blank" rel="noopener nofollow">Amazonで見る</a>
-      <a href="https://item.rakuten.co.jp/e-konekuto/4901301390424/" class="aff-btn btn-rakuten" target="_blank" rel="noopener nofollow">楽天で見る</a>
-    </div>
-  </div>
-
-  <!-- ★ 広告② 記事中 -->
-  <!-- sunscreen -->
-  <ins class="adsbygoogle"
-      style="display:block"
-      data-ad-client="ca-pub-3194469533822630"
-      data-ad-slot="7631769546"
-      data-ad-format="auto"
-      data-full-width-responsive="true"></ins>
-  <script>
-      (adsbygoogle = window.adsbygoogle || []).push({});
-  </script>
-
-  <!-- 3位 -->
-  <div class="rank-card">
-    <div class="rank-header">
-      <div class="rank-num bronze">3</div>
-      <div>
-        <div class="rank-name">Bioré ビオレUV アクアリッチ ウォータリーエッセンス 100g</div>
-        <div class="rank-price">成分：ウォータリー処方 / SPF50・（Amazon限定）</div>
-      </div>
-    </div>
-    <div class="rank-specs">
-      <span class="spec-tag">SPF50</span>
-      <span class="spec-tag">みずみずしい</span>
-      <span class="spec-tag">ウォータリー</span>
-      <span class="spec-tag">ビオレ</span>
-      <span class="spec-tag">使いやすい</span>
-      <span class="spec-tag">日常</span>
-    </div>
-    <p class="rank-desc">みずみずしい使用感のウォータリータイプ。肌にのばしやすく、日常のケアとして軽やかに続けやすいのがポイントです。「Amazon限定」と書かれていても、内容としては流通されている商品が想定されます（量が限定の場合）。肌なじみ重視の方に向いた1本です。</p>
-    <div class="btn-row">
-      <a href="https://amzn.to/4eQ4PsM" class="aff-btn btn-amazon" target="_blank" rel="noopener nofollow">Amazonで見る</a>
-      <a href="https://item.rakuten.co.jp/kaleidolife/jjj128/" class="aff-btn btn-rakuten" target="_blank" rel="noopener nofollow">楽天で見る</a>
-    </div>
-  </div>
-
-  <!-- 4位 -->
-  <div class="rank-card">
-    <div class="rank-header">
-      <div class="rank-num rank4">4</div>
-      <div>
-        <div class="rank-name">Bioré ビオレ アスリズム プロテクトエッセンス 日焼け止め</div>
-        <div class="rank-price">成分：エッセンス処方 / SPF50+・PA++++</div>
-      </div>
-    </div>
-    <div class="rank-specs">
-      <span class="spec-tag">SPF50+</span>
-      <span class="spec-tag">PA++++</span>
-      <span class="spec-tag">アスリズム</span>
-      <span class="spec-tag">エッセンス</span>
-      <span class="spec-tag">日やけ対策</span>
-      <span class="spec-tag">外出向き</span>
-    </div>
-    <p class="rank-desc">アクティブシーンにも合わせやすいタイプのエッセンス系。SPF50+・PA++++でしっかりカバーしつつ、テクスチャーが軽めで使い続けやすいのが魅力です。通勤・通学や、日差しが強い季節の外出で活躍しやすい1本です。</p>
-    <div class="btn-row">
-      <a href="https://amzn.to/4tRhdh0" class="aff-btn btn-amazon" target="_blank" rel="noopener nofollow">Amazonで見る</a>
-      <a href="https://item.rakuten.co.jp/e-konekuto/4901301431073/" class="aff-btn btn-rakuten" target="_blank" rel="noopener nofollow">楽天で見る</a>
-    </div>
-  </div>
-
-  <!-- 5位 -->
-  <div class="rank-card">
-    <div class="rank-header">
-      <div class="rank-num rank5">5</div>
-      <div>
-        <div class="rank-name">スキンアクア(SKIN AQUA) ヒアルロンセラムUV SPF50+・PA++++</div>
-        <div class="rank-price">成分：エタノールフリー / 無香料・無着色・パラベンフリー（敏感肌想定）</div>
-      </div>
-    </div>
-    <div class="rank-specs">
-      <span class="spec-tag">SPF50+</span>
-      <span class="spec-tag">PA++++</span>
-      <span class="spec-tag">ヒアルロン酸</span>
-      <span class="spec-tag">エタノールフリー</span>
-      <span class="spec-tag">無香料</span>
-      <span class="spec-tag">敏感肌</span>
-      <span class="spec-tag">ジェル/美容下地</span>
-    </div>
-    <p class="rank-desc">敏感肌でも使いやすい条件（エタノールフリー・無香料・無着色など）を重視したUVタイプ。3種のヒアルロン酸を配合して、うるおいを感じる仕上がりを狙えます。化粧下地としても使える設計のため、朝の時短にもおすすめです。</p>
-    <div class="btn-row">
-      <a href="https://amzn.to/42bYyAb" class="aff-btn btn-amazon" target="_blank" rel="noopener nofollow">Amazonで見る</a>
-      <a href="https://item.rakuten.co.jp/jackknife/aj4737e56b86c341/" class="aff-btn btn-rakuten" target="_blank" rel="noopener nofollow">楽天で見る</a>
-    </div>
-  </div>
-
-  <!-- 比較表 -->
-  <h2 id="comparison">5製品まとめ比較表</h2>
-  <table class="comparison-table">
-    <thead>
-      <tr>
-        <th>順位</th>
-        <th>商品名</th>
-        <th>SPF/PA</th>
-        <th>タイプ</th>
-        <th>おすすめの人</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>1</td>
-        <td>スキンアクア スーパーモイスチャーUVジェル</td>
-        <td>SPF50+ / PA++++</td>
-        <td>ジェル・保湿</td>
-        <td>乾燥しやすい人</td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>ニベアUV ディープ プロテクト &amp; ケア ジェル</td>
-        <td>SPF50+ / PA++++</td>
-        <td>ジェル・ケア</td>
-        <td>予防美容も重視</td>
-      </tr>
-      <tr>
-        <td>3</td>
-        <td>ビオレUV アクアリッチ ウォータリーエッセンス</td>
-        <td>SPF50</td>
-        <td>ウォータリー</td>
-        <td>軽い付け心地が好き</td>
-      </tr>
-      <tr>
-        <td>4</td>
-        <td>ビオレ アスリズム プロテクトエッセンス</td>
-        <td>SPF50+ / PA++++</td>
-        <td>エッセンス</td>
-        <td>外出・アクティブ向き</td>
-      </tr>
-      <tr>
-        <td>5</td>
-        <td>スキンアクア ヒアルロンセラムUV</td>
-        <td>SPF50+ / PA++++</td>
-        <td>敏感肌配慮・美容下地</td>
-        <td>低刺激条件を重視</td>
-      </tr>
-    </tbody>
-  </table>
-
-  <!-- まとめ -->
-  <h2 id="summary">まとめ</h2>
-  <p>今回は日焼け止めおすすめランキング5選を紹介しました。選ぶときは、SPF/PAに加えて<strong>乾燥しにくさ・使用感・刺激への配慮</strong>をチェックするのが重要です。</p>
-  <div class="point-box">
-    <ul>
-      <li>💗 乾燥しやすい → <strong>1位 スキンアクアUVジェル</strong></li>
-      <li>予防美容も重視 → <strong>2位 ニベアUVジェル</strong></li>
-      <li>みずみずしく軽い → <strong>3位 ビオレUVアクアリッチ</strong></li>
-      <li>外出・アクティブ → <strong>4位 ビオレ アスリズム</strong></li>
-      <li>敏感肌配慮 → <strong>5位 ヒアルロンセラムUV</strong></li>
-    </ul>
-  </div>
-  <p>気になった商品は各リンクから在庫や価格も確認してみてください。</p>
-
-  <!-- ★ 広告③ 記事下 -->
-  <!-- sunscreen -->
-  <ins class="adsbygoogle"
-      style="display:block"
-      data-ad-client="ca-pub-3194469533822630"
-      data-ad-slot="7631769546"
-      data-ad-format="auto"
-      data-full-width-responsive="true"></ins>
-  <script>
-      (adsbygoogle = window.adsbygoogle || []).push({});
-  </script>
-  
-</article>
-</main>
-
-<aside class="sidebar">
-  <ins class="adsbygoogle"
-       style="display:block"
-       data-ad-client="ca-pub-3194469533822630"
-       data-ad-slot="8492206482"
-       data-ad-format="auto"
-       data-full-width-responsive="true"></ins>
-  <script>
-    (adsbygoogle = window.adsbygoogle || []).push({});
-  </script>
-
-  <div class="sidebar-card">
-    <h4>人気記事</h4>
-    <ul>
-      <li><a href="#">化粧水おすすめランキング5選</a></li>
-      <li><a href="#">日焼け止め徹底比較2026</a></li>
-      <li><a href="#">洗顔フォームおすすめ5選</a></li>
-      <li><a href="#">韓国コスメ人気ランキング</a></li>
-    </ul>
-  </div>
-  <div class="sidebar-card">
-    <h4>カテゴリー</h4>
-    <ul>
-      <li><a href="#">美容液</a></li>
-      <li><a href="#">化粧水・乳液</a></li>
-      <li><a href="#">日焼け止め</a></li>
-      <li><a href="#">韓国コスメ</a></li>
-    </ul>
-  </div>
-</aside>
-</div>
-
-<footer>
-  <p>© 2026 美肌ラボ | <a href="#">プライバシーポリシー</a> | <a href="#">お問い合わせ</a></p>
-  <p style="margin-top:0.5rem;font-size:0.75rem;">※本サイトはアフィリエイト広告・Google AdSenseを利用しています。</p>
-</footer>
-
 </body>
 </html>
+
